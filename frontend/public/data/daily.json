@@ -6679,12 +6679,28 @@
     "sws_pct":27.6022890912,
     "rem_pct":25.4780415523,
     "sleep_efficiency":95.92728,
-    "strain":5.646166,
+    "strain":7.6578593,
     "hrv_baseline":103.8201237333,
     "autonomic_recovery":105.5791941469,
-    "load_ratio":0.0733268312,
+    "load_ratio":0.0994527182,
     "cv_hrv":0.1349297097,
     "stability":86.5070290269,
     "archetype":"The Phoenix"
+  },
+  {
+    "date":"2026-11-28",
+    "recovery_score":67.0,
+    "hrv":104.059364,
+    "rhr":49.0,
+    "sws_pct":22.120811418,
+    "rem_pct":25.6959876131,
+    "sleep_efficiency":97.568855,
+    "strain":5.3604364,
+    "hrv_baseline":103.5404745333,
+    "autonomic_recovery":100.5011465024,
+    "load_ratio":0.0800065134,
+    "cv_hrv":0.0875251303,
+    "stability":91.247486971,
+    "archetype":"The Vessel"
   }
 ]
