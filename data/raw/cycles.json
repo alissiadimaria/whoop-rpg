@@ -1,20 +1,37 @@
 [
   {
+    "id": 1999880785,
+    "user_id": 31526255,
+    "created_at": "2026-12-01T16:06:17.002Z",
+    "updated_at": "2026-12-02T12:37:49.723Z",
+    "start": "2026-12-02T05:04:18.900Z",
+    "end": null,
+    "timezone_offset": "-05:00",
+    "score_state": "SCORED",
+    "score": {
+      "strain": 3.2516513,
+      "kilojoule": 2216.5505,
+      "average_heart_rate": 50,
+      "max_heart_rate": 110
+    },
+    "step_count": 453
+  },
+  {
     "id": 1997169832,
     "user_id": 31526255,
     "created_at": "2026-11-30T16:03:54.681Z",
-    "updated_at": "2026-11-30T16:04:02.066Z",
+    "updated_at": "2026-12-02T12:38:03.920Z",
     "start": "2026-11-30T08:05:08.700Z",
-    "end": null,
+    "end": "2026-12-02T05:04:18.900Z",
     "timezone_offset": "-08:00",
     "score_state": "SCORED",
     "score": {
-      "strain": 7.152136,
-      "kilojoule": 6253.207,
-      "average_heart_rate": 66,
-      "max_heart_rate": 145
+      "strain": 18.118189,
+      "kilojoule": 14867.297,
+      "average_heart_rate": 67,
+      "max_heart_rate": 188
     },
-    "step_count": 8261
+    "step_count": 17701
   },
   {
     "id": 1994376476,
