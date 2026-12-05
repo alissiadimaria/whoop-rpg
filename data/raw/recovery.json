@@ -1,5 +1,21 @@
 [
   {
+    "cycle_id": 2010058654,
+    "sleep_id": "fe9fefe7-774d-4711-a834-8f95a2e998ee",
+    "user_id": 31526255,
+    "created_at": "2026-12-05T13:49:36.907Z",
+    "updated_at": "2026-12-05T13:49:36.907Z",
+    "score_state": "SCORED",
+    "score": {
+      "user_calibrating": false,
+      "recovery_score": 90.0,
+      "resting_heart_rate": 47.0,
+      "hrv_rmssd_milli": 106.081795,
+      "spo2_percentage": 97.117645,
+      "skin_temp_celsius": 34.272335
+    }
+  },
+  {
     "cycle_id": 2007564146,
     "sleep_id": "02ba5574-e439-4433-8a99-dd908771b6ca",
     "user_id": 31526255,
