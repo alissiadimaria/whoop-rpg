@@ -1,5 +1,67 @@
 [
   {
+    "id": "528dd7c2-52f7-41c1-976a-31e51812542d",
+    "v1_id": null,
+    "user_id": 31526255,
+    "created_at": "2026-12-10T00:56:46.182Z",
+    "updated_at": "2026-12-10T00:56:50.505Z",
+    "start": "2026-12-10T00:15:00.610Z",
+    "end": "2026-12-10T00:39:59.590Z",
+    "timezone_offset": "-05:00",
+    "sport_name": "walking",
+    "score_state": "SCORED",
+    "score": {
+      "strain": 4.3169727,
+      "average_heart_rate": 89,
+      "max_heart_rate": 103,
+      "kilojoule": 132.68466,
+      "percent_recorded": 1.0,
+      "distance_meter": null,
+      "altitude_gain_meter": null,
+      "altitude_change_meter": null,
+      "zone_durations": {
+        "zone_zero_milli": 1496980,
+        "zone_one_milli": 2000,
+        "zone_two_milli": 0,
+        "zone_three_milli": 0,
+        "zone_four_milli": 0,
+        "zone_five_milli": 0
+      }
+    },
+    "sport_id": 63
+  },
+  {
+    "id": "000fc947-c7bc-49ef-90c0-b326cae05256",
+    "v1_id": null,
+    "user_id": 31526255,
+    "created_at": "2026-12-09T21:36:33.558Z",
+    "updated_at": "2026-12-09T21:36:38.363Z",
+    "start": "2026-12-09T20:51:00.810Z",
+    "end": "2026-12-09T21:17:59.780Z",
+    "timezone_offset": "-05:00",
+    "sport_name": "walking",
+    "score_state": "SCORED",
+    "score": {
+      "strain": 5.151542,
+      "average_heart_rate": 101,
+      "max_heart_rate": 131,
+      "kilojoule": 295.12772,
+      "percent_recorded": 1.0,
+      "distance_meter": null,
+      "altitude_gain_meter": null,
+      "altitude_change_meter": null,
+      "zone_durations": {
+        "zone_zero_milli": 778990,
+        "zone_one_milli": 839980,
+        "zone_two_milli": 0,
+        "zone_three_milli": 0,
+        "zone_four_milli": 0,
+        "zone_five_milli": 0
+      }
+    },
+    "sport_id": 63
+  },
+  {
     "id": "9349f010-a3cd-4df0-a28e-cb820e0fbfe4",
     "v1_id": null,
     "user_id": 31526255,
