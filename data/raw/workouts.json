@@ -1,5 +1,98 @@
 [
   {
+    "id": "8a490430-940f-4f14-aa00-02a9cab70728",
+    "v1_id": null,
+    "user_id": 31526255,
+    "created_at": "2026-12-12T22:41:28.828Z",
+    "updated_at": "2026-12-12T22:41:33.348Z",
+    "start": "2026-12-12T22:04:00.250Z",
+    "end": "2026-12-12T22:19:59.230Z",
+    "timezone_offset": "-05:00",
+    "sport_name": "walking",
+    "score_state": "SCORED",
+    "score": {
+      "strain": 4.4547772,
+      "average_heart_rate": 97,
+      "max_heart_rate": 117,
+      "kilojoule": 131.90451,
+      "percent_recorded": 1.0,
+      "distance_meter": null,
+      "altitude_gain_meter": null,
+      "altitude_change_meter": null,
+      "zone_durations": {
+        "zone_zero_milli": 681980,
+        "zone_one_milli": 277000,
+        "zone_two_milli": 0,
+        "zone_three_milli": 0,
+        "zone_four_milli": 0,
+        "zone_five_milli": 0
+      }
+    },
+    "sport_id": 63
+  },
+  {
+    "id": "b85c62bb-e82e-4b17-a5b2-25a977111f10",
+    "v1_id": null,
+    "user_id": 31526255,
+    "created_at": "2026-12-12T21:51:16.352Z",
+    "updated_at": "2026-12-12T21:51:21.576Z",
+    "start": "2026-12-12T20:24:00.350Z",
+    "end": "2026-12-12T21:34:59.280Z",
+    "timezone_offset": "-05:00",
+    "sport_name": "walking",
+    "score_state": "SCORED",
+    "score": {
+      "strain": 5.6266932,
+      "average_heart_rate": 92,
+      "max_heart_rate": 119,
+      "kilojoule": 432.6177,
+      "percent_recorded": 1.0,
+      "distance_meter": null,
+      "altitude_gain_meter": null,
+      "altitude_change_meter": null,
+      "zone_durations": {
+        "zone_zero_milli": 4002930,
+        "zone_one_milli": 256000,
+        "zone_two_milli": 0,
+        "zone_three_milli": 0,
+        "zone_four_milli": 0,
+        "zone_five_milli": 0
+      }
+    },
+    "sport_id": 63
+  },
+  {
+    "id": "6504895d-4eeb-4560-a291-d9cdaaa8be04",
+    "v1_id": null,
+    "user_id": 31526255,
+    "created_at": "2026-12-12T18:25:27.625Z",
+    "updated_at": "2026-12-12T18:25:48.050Z",
+    "start": "2026-12-12T17:03:59.748Z",
+    "end": "2026-12-12T18:25:27.183Z",
+    "timezone_offset": "-05:00",
+    "sport_name": "weightlifting",
+    "score_state": "SCORED",
+    "score": {
+      "strain": 12.27038,
+      "average_heart_rate": 96,
+      "max_heart_rate": 140,
+      "kilojoule": 764.52057,
+      "percent_recorded": 0.999911,
+      "distance_meter": null,
+      "altitude_gain_meter": null,
+      "altitude_change_meter": null,
+      "zone_durations": {
+        "zone_zero_milli": 2606950,
+        "zone_one_milli": 2166980,
+        "zone_two_milli": 113000,
+        "zone_three_milli": 0,
+        "zone_four_milli": 0,
+        "zone_five_milli": 0
+      }
+    },
+    "sport_id": 45
+  },
+  {
     "id": "6a2b9ed9-b587-4a20-b75d-dbfa8e7705ec",
     "v1_id": null,
     "user_id": 31526255,
