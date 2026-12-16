@@ -1,5 +1,40 @@
 [
   {
+    "id": "9023a309-9db0-4f5a-ae7d-461bb9c7792a",
+    "cycle_id": -2145506620,
+    "v1_id": null,
+    "user_id": 31526255,
+    "created_at": "2026-12-15T12:35:28.845Z",
+    "updated_at": "2026-12-15T12:35:28.845Z",
+    "start": "2026-12-15T05:06:31.020Z",
+    "end": "2026-12-15T12:19:51.620Z",
+    "timezone_offset": "-05:00",
+    "nap": false,
+    "score_state": "SCORED",
+    "score": {
+      "stage_summary": {
+        "total_in_bed_time_milli": 26000600,
+        "total_awake_time_milli": 1831030,
+        "total_no_data_time_milli": 0,
+        "total_light_sleep_time_milli": 11499290,
+        "total_slow_wave_sleep_time_milli": 8289100,
+        "total_rem_sleep_time_milli": 4381180,
+        "sleep_cycle_count": 6,
+        "disturbance_count": 11
+      },
+      "sleep_needed": {
+        "baseline_milli": 27277458,
+        "need_from_sleep_debt_milli": 0,
+        "need_from_recent_strain_milli": 1898886,
+        "need_from_recent_nap_milli": 0
+      },
+      "respiratory_rate": 13.359375,
+      "sleep_performance_percentage": 86.0,
+      "sleep_consistency_percentage": 82.0,
+      "sleep_efficiency_percentage": 92.95774
+    }
+  },
+  {
     "id": "327d929b-b8ad-4a64-9524-ca4e4a2669b6",
     "cycle_id": 2033697400,
     "v1_id": null,
