@@ -6967,12 +6967,28 @@
     "sws_pct":33.3341735253,
     "rem_pct":26.6846290862,
     "sleep_efficiency":98.94985,
-    "strain":6.0715036,
+    "strain":6.390883,
     "hrv_baseline":100.9184260333,
     "autonomic_recovery":73.6224819593,
-    "load_ratio":0.1556795795,
+    "load_ratio":0.1638687949,
     "cv_hrv":0.1835181327,
     "stability":81.6481867275,
+    "archetype":"The Shadow"
+  },
+  {
+    "date":"2026-12-17",
+    "recovery_score":40.0,
+    "hrv":79.244774,
+    "rhr":52.0,
+    "sws_pct":25.0709835928,
+    "rem_pct":23.497886846,
+    "sleep_efficiency":94.10474,
+    "strain":4.0982127,
+    "hrv_baseline":99.9945828333,
+    "autonomic_recovery":79.249067054,
+    "load_ratio":0.1024553175,
+    "cv_hrv":0.187326557,
+    "stability":81.2673442957,
     "archetype":"The Shadow"
   }
 ]
