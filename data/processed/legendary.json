@@ -228,18 +228,6 @@
     "archetype": "The Sovereign"
   },
   {
-    "date": "2026-05-09",
-    "recovery_score": 96.0,
-    "hrv": 142.0,
-    "sws_pct": 29.52,
-    "rem_pct": 15.33,
-    "sleep_efficiency": 92.49,
-    "strain": 7.6,
-    "autonomic_recovery": 116.98,
-    "composite_z": 1.57,
-    "archetype": "The Sovereign"
-  },
-  {
     "date": "2026-02-23",
     "recovery_score": 97.0,
     "hrv": 150.31,
@@ -248,6 +236,18 @@
     "sleep_efficiency": 96.37,
     "strain": 13.01,
     "autonomic_recovery": 120.72,
+    "composite_z": 1.57,
+    "archetype": "The Sovereign"
+  },
+  {
+    "date": "2026-05-09",
+    "recovery_score": 96.0,
+    "hrv": 142.0,
+    "sws_pct": 29.52,
+    "rem_pct": 15.33,
+    "sleep_efficiency": 92.49,
+    "strain": 7.6,
+    "autonomic_recovery": 116.98,
     "composite_z": 1.57,
     "archetype": "The Sovereign"
   },
@@ -321,18 +321,6 @@
     "strain": 5.83,
     "autonomic_recovery": 115.47,
     "composite_z": 1.52,
-    "archetype": "The Sovereign"
-  },
-  {
-    "date": "2025-11-15",
-    "recovery_score": 89.0,
-    "hrv": 158.53,
-    "sws_pct": 34.55,
-    "rem_pct": 23.77,
-    "sleep_efficiency": 93.64,
-    "strain": 8.38,
-    "autonomic_recovery": 122.28,
-    "composite_z": 1.5,
     "archetype": "The Sovereign"
   }
 ]
