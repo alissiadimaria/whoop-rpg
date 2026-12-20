@@ -64,19 +64,19 @@
     }
   },
   {
-    "cycle_id": 2023200243,
-    "sleep_id": "62b8d006-e1af-492b-8365-1be556aa0e98",
+    "cycle_id": -2132320037,
+    "sleep_id": "75b14b06-7540-4e92-a110-e979557afe3b",
     "user_id": 31526255,
-    "created_at": "2026-12-10T12:31:41.150Z",
-    "updated_at": "2026-12-10T12:31:41.150Z",
+    "created_at": "2026-12-20T14:05:16.024Z",
+    "updated_at": "2026-12-20T14:05:16.024Z",
     "score_state": "SCORED",
     "score": {
       "user_calibrating": false,
-      "recovery_score": 74.0,
-      "resting_heart_rate": 48.0,
-      "hrv_rmssd_milli": 101.95788,
-      "spo2_percentage": 96.833336,
-      "skin_temp_celsius": 33.340332
+      "recovery_score": 77.0,
+      "resting_heart_rate": 50.0,
+      "hrv_rmssd_milli": 114.85133,
+      "spo2_percentage": 97.07895,
+      "skin_temp_celsius": 32.809334
     }
   },
   {
@@ -157,6 +157,22 @@
       "hrv_rmssd_milli": 104.1975,
       "spo2_percentage": 98.61539,
       "skin_temp_celsius": 34.1155
+    }
+  },
+  {
+    "cycle_id": 2023200243,
+    "sleep_id": "62b8d006-e1af-492b-8365-1be556aa0e98",
+    "user_id": 31526255,
+    "created_at": "2026-12-10T12:31:41.150Z",
+    "updated_at": "2026-12-10T12:31:41.150Z",
+    "score_state": "SCORED",
+    "score": {
+      "user_calibrating": false,
+      "recovery_score": 74.0,
+      "resting_heart_rate": 48.0,
+      "hrv_rmssd_milli": 101.95788,
+      "spo2_percentage": 96.833336,
+      "skin_temp_celsius": 33.340332
     }
   },
   {

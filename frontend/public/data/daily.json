@@ -7015,12 +7015,28 @@
     "sws_pct":21.7863156576,
     "rem_pct":22.8485370965,
     "sleep_efficiency":97.01306,
-    "strain":4.3270473,
+    "strain":5.57612,
     "hrv_baseline":101.4492919667,
     "autonomic_recovery":125.5776728751,
-    "load_ratio":0.0480783033,
+    "load_ratio":0.0619568889,
     "cv_hrv":0.2165373413,
     "stability":78.3462658734,
+    "archetype":"The Sovereign"
+  },
+  {
+    "date":"2026-12-20",
+    "recovery_score":77.0,
+    "hrv":114.85133,
+    "rhr":50.0,
+    "sws_pct":21.1009744094,
+    "rem_pct":19.1183735691,
+    "sleep_efficiency":93.73173,
+    "strain":14.031177,
+    "hrv_baseline":101.4940476333,
+    "autonomic_recovery":113.1606558987,
+    "load_ratio":0.1822230779,
+    "cv_hrv":0.2173143447,
+    "stability":78.2685655267,
     "archetype":"The Sovereign"
   }
 ]
