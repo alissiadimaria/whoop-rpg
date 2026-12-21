@@ -32,7 +32,7 @@
     "sleep_efficiency": 95.29,
     "strain": 4.56,
     "autonomic_recovery": 117.39,
-    "composite_z": 1.99,
+    "composite_z": 1.98,
     "archetype": "The Sovereign"
   },
   {
@@ -168,18 +168,6 @@
     "archetype": "The Sovereign"
   },
   {
-    "date": "2026-03-23",
-    "recovery_score": 91.0,
-    "hrv": 155.87,
-    "sws_pct": 21.71,
-    "rem_pct": 25.77,
-    "sleep_efficiency": 73.18,
-    "strain": 12.63,
-    "autonomic_recovery": 125.6,
-    "composite_z": 1.64,
-    "archetype": "The Sovereign"
-  },
-  {
     "date": "2026-01-25",
     "recovery_score": 96.0,
     "hrv": 150.83,
@@ -188,6 +176,18 @@
     "sleep_efficiency": 97.17,
     "strain": 5.59,
     "autonomic_recovery": 130.27,
+    "composite_z": 1.64,
+    "archetype": "The Sovereign"
+  },
+  {
+    "date": "2026-03-23",
+    "recovery_score": 91.0,
+    "hrv": 155.87,
+    "sws_pct": 21.71,
+    "rem_pct": 25.77,
+    "sleep_efficiency": 73.18,
+    "strain": 12.63,
+    "autonomic_recovery": 125.6,
     "composite_z": 1.64,
     "archetype": "The Sovereign"
   },
@@ -216,6 +216,18 @@
     "archetype": "The Phoenix"
   },
   {
+    "date": "2026-12-21",
+    "recovery_score": 92.0,
+    "hrv": 135.79,
+    "sws_pct": 28.62,
+    "rem_pct": 29.49,
+    "sleep_efficiency": 94.09,
+    "strain": 15.94,
+    "autonomic_recovery": 132.69,
+    "composite_z": 1.58,
+    "archetype": "The Sovereign"
+  },
+  {
     "date": "2026-05-24",
     "recovery_score": 95.0,
     "hrv": 157.98,
@@ -224,7 +236,7 @@
     "sleep_efficiency": 94.77,
     "strain": 12.62,
     "autonomic_recovery": 128.05,
-    "composite_z": 1.58,
+    "composite_z": 1.57,
     "archetype": "The Sovereign"
   },
   {
