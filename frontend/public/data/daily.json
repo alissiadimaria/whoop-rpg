@@ -7079,12 +7079,28 @@
     "sws_pct":30.2478437278,
     "rem_pct":26.2222110679,
     "sleep_efficiency":96.04355,
-    "strain":15.873344,
+    "strain":16.11889,
     "hrv_baseline":103.3512419333,
     "autonomic_recovery":124.1032208232,
-    "load_ratio":0.1845737674,
+    "load_ratio":0.1874289535,
     "cv_hrv":0.2000489028,
     "stability":79.9951097229,
     "archetype":"The Sovereign"
+  },
+  {
+    "date":"2026-12-24",
+    "recovery_score":59.0,
+    "hrv":106.029625,
+    "rhr":49.0,
+    "sws_pct":23.0572119037,
+    "rem_pct":22.212113303,
+    "sleep_efficiency":93.38817,
+    "strain":13.197055,
+    "hrv_baseline":103.3236514333,
+    "autonomic_recovery":102.6189294795,
+    "load_ratio":0.2236788983,
+    "cv_hrv":0.1988505265,
+    "stability":80.1149473492,
+    "archetype":"The Wanderer"
   }
 ]
