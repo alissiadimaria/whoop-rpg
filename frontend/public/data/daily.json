@@ -7095,12 +7095,28 @@
     "sws_pct":23.0572119037,
     "rem_pct":22.212113303,
     "sleep_efficiency":93.38817,
-    "strain":13.197055,
+    "strain":13.260901,
     "hrv_baseline":103.3236514333,
     "autonomic_recovery":102.6189294795,
-    "load_ratio":0.2236788983,
+    "load_ratio":0.2247610339,
     "cv_hrv":0.1988505265,
     "stability":80.1149473492,
+    "archetype":"The Wanderer"
+  },
+  {
+    "date":"2026-12-25",
+    "recovery_score":65.0,
+    "hrv":114.68093,
+    "rhr":44.0,
+    "sws_pct":28.4475436018,
+    "rem_pct":18.5684908274,
+    "sleep_efficiency":92.905785,
+    "strain":4.440625,
+    "hrv_baseline":103.7523461,
+    "autonomic_recovery":110.5333366529,
+    "load_ratio":0.0683173077,
+    "cv_hrv":0.1582604477,
+    "stability":84.1739552255,
     "archetype":"The Wanderer"
   }
 ]
