@@ -7037,7 +7037,7 @@
     "load_ratio":0.1824162597,
     "cv_hrv":0.2173143447,
     "stability":78.2685655267,
-    "archetype":"The Warrior"
+    "archetype":"The Sovereign"
   },
   {
     "date":"2026-12-21",
@@ -7159,12 +7159,28 @@
     "sws_pct":24.975075341,
     "rem_pct":32.0925131858,
     "sleep_efficiency":94.62722,
-    "strain":13.388819,
+    "strain":13.419035,
     "hrv_baseline":105.3316461,
     "autonomic_recovery":119.7298956861,
-    "load_ratio":0.1455306413,
+    "load_ratio":0.1458590761,
     "cv_hrv":0.1608766211,
     "stability":83.9123378922,
     "archetype":"The Sovereign"
+  },
+  {
+    "date":"2026-12-29",
+    "recovery_score":64.0,
+    "hrv":107.207954,
+    "rhr":45.0,
+    "sws_pct":32.8300452185,
+    "rem_pct":33.2770840745,
+    "sleep_efficiency":96.20522,
+    "strain":4.576478,
+    "hrv_baseline":105.4365991,
+    "autonomic_recovery":101.6800190021,
+    "load_ratio":0.0715074688,
+    "cv_hrv":0.1597303666,
+    "stability":84.0269633366,
+    "archetype":"The Wanderer"
   }
 ]
