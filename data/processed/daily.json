@@ -2253,7 +2253,7 @@
     "load_ratio":0.0563806494,
     "cv_hrv":0.1143663913,
     "stability":88.5633608741,
-    "archetype":"The Sage"
+    "archetype":"The Vessel"
   },
   {
     "date":"2026-02-23",
@@ -4669,7 +4669,7 @@
     "load_ratio":0.1528382,
     "cv_hrv":0.1296939539,
     "stability":87.0306046053,
-    "archetype":"The Sovereign"
+    "archetype":"The Vessel"
   },
   {
     "date":"2026-07-25",
@@ -7037,7 +7037,7 @@
     "load_ratio":0.1824162597,
     "cv_hrv":0.2173143447,
     "stability":78.2685655267,
-    "archetype":"The Sovereign"
+    "archetype":"The Warrior"
   },
   {
     "date":"2026-12-21",
@@ -7143,12 +7143,28 @@
     "sws_pct":31.1990377385,
     "rem_pct":22.3759575618,
     "sleep_efficiency":98.16189,
-    "strain":4.1288815,
+    "strain":4.516598,
     "hrv_baseline":104.7816121,
     "autonomic_recovery":109.6348373514,
-    "load_ratio":0.0557956959,
+    "load_ratio":0.0610351081,
     "cv_hrv":0.1589502332,
     "stability":84.1049766791,
     "archetype":"The Wanderer"
+  },
+  {
+    "date":"2026-12-28",
+    "recovery_score":92.0,
+    "hrv":126.11347,
+    "rhr":43.0,
+    "sws_pct":24.975075341,
+    "rem_pct":32.0925131858,
+    "sleep_efficiency":94.62722,
+    "strain":13.388819,
+    "hrv_baseline":105.3316461,
+    "autonomic_recovery":119.7298956861,
+    "load_ratio":0.1455306413,
+    "cv_hrv":0.1608766211,
+    "stability":83.9123378922,
+    "archetype":"The Sovereign"
   }
 ]
