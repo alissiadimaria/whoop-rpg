@@ -1,5 +1,75 @@
 [
   {
+    "id": "a4e0c353-0d1b-4daf-8853-860426557437",
+    "cycle_id": -2106036662,
+    "v1_id": null,
+    "user_id": 31526255,
+    "created_at": "2026-12-30T12:43:11.695Z",
+    "updated_at": "2026-12-30T12:43:11.695Z",
+    "start": "2026-12-30T03:05:39.320Z",
+    "end": "2026-12-30T12:32:33.160Z",
+    "timezone_offset": "-05:00",
+    "nap": false,
+    "score_state": "SCORED",
+    "score": {
+      "stage_summary": {
+        "total_in_bed_time_milli": 34013840,
+        "total_awake_time_milli": 2401070,
+        "total_no_data_time_milli": 0,
+        "total_light_sleep_time_milli": 17409450,
+        "total_slow_wave_sleep_time_milli": 7028120,
+        "total_rem_sleep_time_milli": 7175200,
+        "sleep_cycle_count": 6,
+        "disturbance_count": 10
+      },
+      "sleep_needed": {
+        "baseline_milli": 27274233,
+        "need_from_sleep_debt_milli": 1136536,
+        "need_from_recent_strain_milli": 180152,
+        "need_from_recent_nap_milli": -16134600
+      },
+      "respiratory_rate": 16.347656,
+      "sleep_performance_percentage": 42.0,
+      "sleep_consistency_percentage": 19.0,
+      "sleep_efficiency_percentage": 92.9409
+    }
+  },
+  {
+    "id": "95f99920-bd83-4b4d-9018-d0a24910aee8",
+    "cycle_id": -2108553232,
+    "v1_id": null,
+    "user_id": 31526255,
+    "created_at": "2026-12-30T00:13:54.904Z",
+    "updated_at": "2026-12-30T00:13:54.926Z",
+    "start": "2026-12-29T17:28:06.930Z",
+    "end": "2026-12-30T00:01:12.430Z",
+    "timezone_offset": "-05:00",
+    "nap": true,
+    "score_state": "SCORED",
+    "score": {
+      "stage_summary": {
+        "total_in_bed_time_milli": 23585500,
+        "total_awake_time_milli": 7450900,
+        "total_no_data_time_milli": 0,
+        "total_light_sleep_time_milli": 9196140,
+        "total_slow_wave_sleep_time_milli": 4985390,
+        "total_rem_sleep_time_milli": 1953070,
+        "sleep_cycle_count": 5,
+        "disturbance_count": 3
+      },
+      "sleep_needed": {
+        "baseline_milli": 27274447,
+        "need_from_sleep_debt_milli": 1136536,
+        "need_from_recent_strain_milli": 169747,
+        "need_from_recent_nap_milli": 0
+      },
+      "respiratory_rate": 15.703125,
+      "sleep_performance_percentage": 19.0,
+      "sleep_consistency_percentage": 31.0,
+      "sleep_efficiency_percentage": 68.40898
+    }
+  },
+  {
     "id": "4c792be5-9cdc-436c-8a5a-edf9c8ee5439",
     "cycle_id": -2108553232,
     "v1_id": null,

@@ -36,6 +36,18 @@
     "archetype": "The Shadow"
   },
   {
+    "date": "2026-12-30",
+    "recovery_score": 10.0,
+    "hrv": 59.63,
+    "sws_pct": 22.23,
+    "rem_pct": 22.7,
+    "sleep_efficiency": 92.94,
+    "strain": 7.22,
+    "autonomic_recovery": 57.28,
+    "composite_z": -2.52,
+    "archetype": "The Shadow"
+  },
+  {
     "date": "2026-11-08",
     "recovery_score": 34.0,
     "hrv": 82.01,
