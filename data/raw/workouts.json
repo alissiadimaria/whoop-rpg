@@ -1,5 +1,36 @@
 [
   {
+    "id": "68e08a92-1e50-4c8b-8791-b425031b7a7a",
+    "v1_id": null,
+    "user_id": 31526255,
+    "created_at": "2026-12-31T22:11:29.306Z",
+    "updated_at": "2026-12-31T22:11:34.574Z",
+    "start": "2026-12-31T20:48:00.540Z",
+    "end": "2026-12-31T21:49:59.460Z",
+    "timezone_offset": "-05:00",
+    "sport_name": "walking",
+    "score_state": "SCORED",
+    "score": {
+      "strain": 4.0052123,
+      "average_heart_rate": 83,
+      "max_heart_rate": 98,
+      "kilojoule": 274.60123,
+      "percent_recorded": 1.0,
+      "distance_meter": null,
+      "altitude_gain_meter": null,
+      "altitude_change_meter": null,
+      "zone_durations": {
+        "zone_zero_milli": 3718920,
+        "zone_one_milli": 0,
+        "zone_two_milli": 0,
+        "zone_three_milli": 0,
+        "zone_four_milli": 0,
+        "zone_five_milli": 0
+      }
+    },
+    "sport_id": 63
+  },
+  {
     "id": "dd3efbca-86f4-4693-bed1-63911de2f158",
     "v1_id": null,
     "user_id": 31526255,
